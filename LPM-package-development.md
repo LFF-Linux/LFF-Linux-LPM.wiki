@@ -33,7 +33,7 @@ After you make it, place it in the root of your software, and put it's name in t
 
 ## Final steps
 1. Post it on GitHub in a public repository
-2. Put it on r/LFF_Linux so I can see and review it
+2. Put it on [r/LFF_Linux](https://www.reddit.com/r/LFF_Linux/) so I can see and review it
 3. Hope it gets published! (very likely)
 
 And this time, you are actually done! If everything went well, you just got your software onto LPM, letting the entirety of Debian/Debian-based install it with LPM! Thank you for contributing!
