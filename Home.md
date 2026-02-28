@@ -4,4 +4,4 @@ This wiki contains extended help for LPM's commands, and also contains help for 
 
 ## Table of Contents
 * [Extended Command Help](https://github.com/LFF-Linux/LFF-Linux-LPM/wiki/How-to-use-LPM)
-* Developer's guide: 
+* [Developer's guide](https://github.com/LFF-Linux/LFF-Linux-LPM/wiki/LPM-package-development)
