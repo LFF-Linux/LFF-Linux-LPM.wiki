@@ -19,7 +19,7 @@ AND/OR:
 
 * installeddirpath= flag with the directory path(s) of any director(ies) that are not in the package's install directory (/home/user/.config/lff-linux/packages). The(se) director(ies) will be deleted on uninstallation of the program. Please include the absolute path(s) of the director(ies), separated by commas with or without spaces, replacing the username with {username}
 
-And you're done! Just with the config though. If you don't have an installer file, then you are actually done. If you do, here is the basics of making one.
+And you're done! Just with the config though. If you don't have an installer file, then you are actually done and you can go to the final steps. If you do want to have an installer, here is the basics of making one.
 
 ## Creating an install file
 The install file is a python file with any name. If specified in the config (see above) it will be ran after dependencies are installed. This install file could do anything, this isn't a python tutorial, but it usually does one of these things, if not a combination of them:
