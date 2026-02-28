@@ -1,1 +1,1 @@
-[Go back to the home page]()
+[Go back to the home page](https://github.com/LFF-Linux/LFF-Linux-LPM/wiki)
